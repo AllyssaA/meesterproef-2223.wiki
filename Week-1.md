@@ -43,6 +43,8 @@ Op donderdag 1 juni zijn we begonnen met het opzetten van het concept in HTML en
 
 Op vrijdag 2 juni heb ik onderzoek gedaan naar de OBA API en dit besproken met het team.
 
+![Prototype Week 1](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/week1.png?raw=true)
+
 ## Verwijzingen
 [OBA onderzoek](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/API-Oba)
 
