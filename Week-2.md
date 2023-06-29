@@ -44,3 +44,5 @@ Deze twee dagen heb ik m’n code gerefactored. Roshnie besloot om uit het team 
 
 # Bronnen
 JSON.stringify() - JavaScript | MDN. (2023, 6 april). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
+
+[Prototype Week 2](https://github.com/Hoa0/Laagdrempelig-zoeken/tree/14-prototype-wk-2)
