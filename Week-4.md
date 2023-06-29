@@ -182,6 +182,8 @@ Er werd ook voorgesteld om een OBA-medewerker te integreren in de chat. Bij elke
 
 Iris gaf ook feedback en was het eens met Mark. Ze vond de uitstraling van de assistent prettig en toegankelijk. Er was weinig afleiding eromheen. Ze merkte op dat er moeilijke woorden werden gebruikt, zoals 'catalogus'. Ze stelde voor om een ander woord te gebruiken, zoals 'zoek in ons aanbod' of 'waarover wil je meer weten?', om het nog toegankelijker te maken voor een bredere groep mensen. Iris suggereerde ook om ChatGPT te gebruiken om de taal laagdrempeliger te maken.
 
+![Meer resultaten zoeken](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/huidigb.png?raw=true)
+
 
 ## Bronnen
 Event: preventDefault() method - Web APIs | MDN. (2023, 7 april). https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault
