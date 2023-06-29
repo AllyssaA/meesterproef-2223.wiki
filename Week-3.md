@@ -2,6 +2,9 @@
 
 Op maandag hebben we de debriefing aangepast vanwege de opsplitsing van het team. Als gevolg hiervan hebben we in een korte tijd een geheel nieuwe planning opgesteld. Op dezelfde dag hebben we snel een prototype ontwikkeld in HTML, CSS en JS, zodat we nog steeds ons prototype van week 2 kunnen presenteren op dinsdag.
 
+![Prototype Week 3](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/week3a.png?raw=true)
+![Prototype Week 3](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/week3b.png?raw=true)
+
 Dinsdag hebben we een coachingsgesprek gehad met Joost waarin we het over het team hebben gehad. Het team is opgesplitst en ik ga nu verder met Thuan-Hoa. Samen zijn we een nieuwe repository gestart.
 
 Op 13 juni was opdrachtgever Mark aanwezig op locatie OBA. Tijdens het gesprek zijn de meest voorkomende vragen bij de OBA besproken, evenals enkele verbeterpunten en suggesties:
