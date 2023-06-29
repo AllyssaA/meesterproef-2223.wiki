@@ -139,6 +139,50 @@ Uncaught (in promise) Error: A listener indicated an asynchronous response by re
 
 Na wat zoeken op Google naar antwoorden heb ik `event.preventDefault()` toegevoegd boven aan de `handleSearchFormSubmit` function.
 
+## Woensdag
+
+Op 21-06-23 heb ik een code review gehad met Justus. Tijdens deze review heb ik verteld waar we momenteel staan en wat onze tech stack is. Daarnaast heb ik onze stappen naar volgende week besproken, vergelijkbaar met een technische stand-up.
+
+Ik heb aangegeven dat we goed op weg zijn. We hebben echter besloten om geen natural processing language met ChatGPT toe te voegen, vanwege tijdgebrek en het feit dat de technische complexiteit van de code die we van de opdrachtgever hebben ontvangen te hoog is voor ons. Daarom hebben we ervoor gekozen om ons de rest van de week te richten op de UI/UX van het project.
+
+Als advies heb ik voorgesteld om taken op te splitsen door middel van pokeren. Dit houdt in dat we de grote taken opsplitsen in kleinere taken, zodat we een overzicht krijgen van waar we naartoe werken.
+
+## Donderdag/Vrijdag
+
+Op 22-06 hebben we een design review gehad met Vasilis. Tijdens de review zijn de volgende punten besproken:
+
+- Er moet een scrollfunctionaliteit worden toegevoegd aan een element met behulp van een href-id.
+- Het lettertype moet vergroot worden.
+- Er moet marge worden toegevoegd aan de titel.
+- Er is al een zoekinvoer (input) toegevoegd onderaan met behulp van een grid.
+- Er moet een hiërarchie worden aangebracht in de kaarten (cards).
+- Het contrast moet verbeterd worden.
+- De knoppen moeten worden vormgegeven met verschillende toestanden, zoals actief (active), zweven (hover) en focus.
+- De grootte van de afbeelding moet worden aangepast naar de hoogte van het viewport en de hoogte van de scrollcontainer.
+- Er moet een z-index worden toegevoegd aan de CSS voor het laden van inhoud.
+- Er moet een 'width: fit-content;' en 'margin-left: auto;' worden toegevoegd.
+
+Deze punten zijn besproken tijdens de design review en zullen worden aangepakt in de verdere ontwikkeling van het project.
+
+De rest van de week heb ik tijd besteed aan de styling van het project.
+
+Op donderdag 22-06 hebben we feedback ontvangen van opdrachtgever Mark. Iris van der Spoel was aanwezig om feedback en opmerkingen te geven.
+
+Er werd opgemerkt dat aanvullend zoeken een mooie feature is. Er was echter verwarring over de zoekfunctionaliteit. Wat is de flow? De keuze ligt bij de gebruiker of ze ervoor kiezen om te zoeken met de ingevoerde tekst of op basis van een entiteit. Het is belangrijk om dit duidelijk te maken tijdens de onboarding. Gebruikers hoeven niet per se een keuze te maken, ze kunnen direct hieronder zoeken.
+
+Er werd voorgesteld om mogelijk 4 of 5 resultaten naast elkaar weer te geven en een knop toe te voegen om meer resultaten in te laden. We moeten ook kijken naar de plaatsing van de resultaten in de chat op de webpagina.
+
+Er werd gevraagd om een PNG-versie van het OBA-logo te kunnen downloaden op de website. Het zou ook goed zijn om het invoerveld te stylen en deze visueel te verbinden met de knoppen.
+
+Er werd gesuggereerd om te kijken of het mogelijk is om activiteiten en nieuwsberichten onderaan te plaatsen. Daarnaast werd voorgesteld om de gebruiker te begeleiden naar de locatie van de huidige 4 knoppen en hen te informeren dat ze ook kunnen zoeken.
+
+Elke keer dat er een resultaat wordt getoond, kan er gevraagd worden: "Wil je misschien dezelfde knoppen voor acties?" Dit kan een loop creëren waar de gebruiker in terechtkomt.
+
+Er werd ook voorgesteld om een OBA-medewerker te integreren in de chat. Bij elke interactie kan er gevraagd worden of de gebruiker met een OBA-medewerker wil spreken.
+
+Iris gaf ook feedback en was het eens met Mark. Ze vond de uitstraling van de assistent prettig en toegankelijk. Er was weinig afleiding eromheen. Ze merkte op dat er moeilijke woorden werden gebruikt, zoals 'catalogus'. Ze stelde voor om een ander woord te gebruiken, zoals 'zoek in ons aanbod' of 'waarover wil je meer weten?', om het nog toegankelijker te maken voor een bredere groep mensen. Iris suggereerde ook om ChatGPT te gebruiken om de taal laagdrempeliger te maken.
+
+
 ## Bronnen
 Event: preventDefault() method - Web APIs | MDN. (2023, 7 april). https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault
 
