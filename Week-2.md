@@ -41,6 +41,8 @@ console.log(responseDataSet)
 Deze twee dagen heb ik m’n code gerefactored. Roshnie besloot om uit het team te stappen.
 
 
+![Prototype Week 2](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/prototype-wk2.png?raw=true)
+![Prototype Week 2](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/prototype-wk2a.png?raw=true)
 
 # Bronnen
 JSON.stringify() - JavaScript | MDN. (2023, 6 april). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
