@@ -7,3 +7,6 @@ Het logo moet worden aangepast en er moet meer ruimte worden gegeven tussen de k
 Daarnaast moeten we ervoor zorgen dat de resultaten inklappen en dat de vorige resultaten niet worden verwijderd. Dit zorgt voor een betere gebruikerservaring.
 
 Als team zijn we gezamenlijk naar het projectbord gaan kijken om te bepalen wat er mogelijk is om aan te passen en wat niet. We hebben besloten om realistisch te blijven en geen nieuwe functionaliteiten toe te voegen, gezien de beperkte tijd. In plaats daarvan willen we ons richten op het verbeteren van kleine aspecten, zoals het aanpassen van tekst, om het project te verfijnen.
+
+![huidig](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/huidig.png?raw=true)
+![huidig](https://github.com/AllyssaA/meesterproef-2223/blob/main/docs/img/huidigc.png?raw=true)
