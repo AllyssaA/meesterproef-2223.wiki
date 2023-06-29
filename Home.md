@@ -1,1 +1,1 @@
-Welcome to the meesterproef-2223 wiki!
+Welkom bij mijn Product Biografie voor de Meesterproef.
