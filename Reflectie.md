@@ -39,10 +39,18 @@ Ik heb niet heel veel nieuws gedaan aan de styling kant dat ik niet al wist. Tij
 Ik heb een loading state animatie gemaakt voor CSSttR [zie hier](https://codepen.io/AllyssaA/pen/gOQPLge) hier was ik wel een dag of twee mee bezig. De animatie gaat nog niet helemaal soepel, als het boekje terug flipt, verdwaald er een li.
 
 
-## Human Centerd Design
+## Human Centered Design
+>Testen - Er is elke week getest. Er is een verslaglegging van de tests gedaan waarin de test-opzet wordt behandeld en er is een duidelijke conclusie beschreven met do's en dont's over hoe je goed kan testen.
+
+Wekelijks hebben we met de opdrachtgever getest en gepresenteerd over de voortgang van het project. Wekelijks heb ik de testresultaten en feedback bij gehouden in mijn product biografie kan je meer over lezen.
 
 ## Browser Technologies
+Hebben we niet toegepast. Eventlisteners hebben we op de client-side geschreven. De belangrijkste functie voor de opdrhtgever was dat een gebruiker door de OBA API kan door zoeken. Doordat we eventlisteners op de client-side hebben gebouwd, werkt progressive enhancement niet voor ons. Met het gebruik van client-side eventlisteners hebben we input nodig van de gebruiker, als we JavaScript uit zouden zetten zou de hele app niet werken.  
 
 ## Progressive Web App
+>Serverside rendering You’ve implemented serverside rendering and have articulated how it works and why you should want it.
+
+Op de server-side van ons project wordt data vanuit de OBA API opgehaald. Vanuit de client-side wordt een async function getriggered op het moment dat de gebruiker op een catalogus button drukt of iets intypt in chat.
 
 ## Real-Time Web
+We waren van plan om een chat voor een OBA medewerker toe te voegen als functionaliteit. Dit had geen prioriteit voor de opdrachtgever dus hadden we dit als een `Could have` op onze projectboard staan. Uiteindelijk zijn we er niet aan toe gekomen en de opdrachtgever gaf aan dat we naar de huidige chat van OBA konden linken.
